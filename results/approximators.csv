@@ -1,0 +1,10 @@
+history,mapping,control_p_a1_mean,control_share_below_half,devaluation_p_a1_mean,devaluation_share_below_half,contingency_p_a1_mean,contingency_share_below_half,fit_rmse_mean
+"values as input, narrow history",nearest stored query,0.9907742396749498,0.0,0.9664148017490599,0.0,0.9907742396749498,0.0,0.0
+"values as input, narrow history",linear map,0.9907745510374127,0.0,0.010265119373193165,1.0,0.9907745510374127,0.0,5.054807466202949e-16
+"values as input, narrow history",small network,0.9907810569442848,0.0,0.047058773729908854,0.99,0.9907810569442848,0.0,0.0010937704406700033
+"values as input, broad history",nearest stored query,0.9863410304335507,0.0,0.01311504766687682,1.0,0.9863410304335507,0.0,0.0
+"values as input, broad history",linear map,0.9908015757925618,0.0,0.01012149229248246,1.0,0.9908015757925618,0.0,0.00027908962043154614
+"values as input, broad history",small network,0.9906005690555625,0.0,0.010131378706187584,1.0,0.9906005690555625,0.0,0.002423563809112433
+"values and contingencies as input, broad history",nearest stored query,0.9826651638045044,0.0,0.01755925298993953,1.0,0.016890884819334952,1.0,0.0
+"values and contingencies as input, broad history",linear map,0.5060649360717031,0.475,0.4983646872889869,0.485,0.4961616498726029,0.53,0.1881573105402829
+"values and contingencies as input, broad history",small network,0.9903890456543378,0.0,0.010458824844513033,1.0,0.01039322718415574,1.0,0.004131573613318451
